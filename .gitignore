@@ -1,0 +1,30 @@
+# Claude
+.claude/
+
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Kotlin
+*.class
+*.kotlin_module
+
+# APKs / bundles
+*.apk
+*.aab
+
+# Proguard
+*.map
+*.pro.bak
+
+# OS
+.DS_Store
+Thumbs.db
